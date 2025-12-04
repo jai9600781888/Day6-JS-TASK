@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day6 JS TASK</title>
+</head>
+<body>
+    <script>
+        document.write("<h3>1.Create an array of 5 student names.</h3>"); 
+        let studentName=["Nandhini","Tanisha","Saranya","Tharunika","Anitha"];
+        console.log(studentName);
+        document.write(studentName);        
+
+        document.write("<h3>2.Add a new student name to the array using push().</h3>");  
+        studentName.push("Habitha");
+        console.log(studentName);
+        document.write(studentName);   
+
+        document.write("<h3>3.Remove the last student using pop().</h3>"); 
+        studentName.pop();
+        console.log(studentName);
+        document.write(studentName);      
+        
+
+        document.write("<h3>4.Use map() to convert all names to uppercase.</h3>");
+        let newName=studentName.map(name=>name.toUpperCase());
+        console.log(newName);
+        document.write(newName);          
+        
+        document.write("<h3>5.Use filter() to get students whose names start with A.</h3>"); 
+        let nameStart=studentName.filter(name=>name.startsWith("A"));
+        console.log(nameStart);
+        document.write(nameStart);      
+
+               
+        document.write("<h3>6.Use forEach() to print each student name. </h3>");
+        studentName.forEach(function(name,index){
+        console.log(studentName);
+        document.write(name +":"+ index+"<br>");   
+        });
+
+        document.write("<h3>7.Create an object for a book with properties (title, author, price).</h3>"); 
+        let book={
+            Title:"Ponniyin Selvan",
+            Author:"Kalki",
+            Price:1200
+        };
+        for(let key in book){
+            console.log(key+":"+book[key]);
+            document.write(key+":"+book[key]+"<br>");
+        }    
+        
+        document.write("<h3>8.Use Object.keys() to get all book properties.</h3>");
+        console.log(Object.keys(book));
+        document.write(Object.keys(book)+"<br>");
+
+
+        document.write("<h3>9.Use Object.values() to get all book values.</h3>");
+        console.log(Object.values(book));
+        document.write(Object.values(book)+"<br>");
+
+
+        document.write("<h3>10.Add a new property genre to the book object.</h3>");
+        let newProperty={Genre:"Historical-Fiction"};
+        let newBook=Object.assign(book,newProperty);
+        console.log(newBook);
+        document.write(newBook+"<br>");
+        
+
+
+        document.write("<h3>11.Use delete to remove price from the book.</h3>");
+        delete book.Price;
+        console.log(book);
+        document.write(book);
+
+        document.write("<h3>12.Merge a publisher object into the book object.</h3>"); 
+        let publish={Publisher:"Kavitha Publications"};
+        let objectBook=Object.assign(newBook,publish);
+        console.log(objectBook);
+        document.write(objectBook+"<br>");
+
+        document.write("<h3>13.Convert the book object into an array of key-value pairs using  Object.entries().</h3>");
+        let bookentries=Object.entries(book);
+        console.log(bookentries);
+        document.write(bookentries+"<br>");
+        bookentries.forEach(([key,value])=>{
+            document.write(key + ":"+ value+"<br>");
+        });
+
+        document.write("<h3>14.Create an array of 10 numbers and print only the odd numbers using filter()</h3>");
+        let isodd=[10,15,3,9,8,20,67,92,85,12];
+        let odd=isodd.filter(f=>f%2!==0);
+        console.log(odd);
+        document.write(odd);
+
+        document.write("<h3>15.Sort an array of student scores in descending order using sort()</h3>");
+        let scores=[85,80,92,75,68,70];
+        let desScore=scores.sort((a,b)=>b-a);
+        console.log(desScore);
+        document.write(desScore);
+
+
+    </script>
+    
+</body>
+</html>
